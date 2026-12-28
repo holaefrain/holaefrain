@@ -7,19 +7,34 @@
 
 I'm a full-stack developer who works in C++ first. Most of what I build is for music: making it, collecting it, and getting people in a room to dance to it.
 
-### [DOOF](https://github.com/holaefrain/DOOF)
+<a href="https://github.com/holaefrain/DOOF">
+<picture>
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/doof-wide-dark.svg">
+  <source media="(min-width: 700px)" srcset="assets/doof-wide-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/doof-phone-dark.svg">
+  <img src="assets/doof-phone-light.svg" width="100%" alt="DOOF: a kick drum synth plugin (VST3 and standalone) built in C++ with JUCE. You draw the pitch and volume curves instead of picking samples. Edits reach the audio thread through a single atomic pointer swap, so it never waits on a lock.">
+</picture>
+</a>
 
-A kick drum synth plugin (VST3 and standalone) built in C++ with JUCE. You draw the pitch and volume curves instead of picking samples. Edits reach the audio thread through a single atomic pointer swap, so it never waits on a lock.
+<a href="https://github.com/holaefrain/CR8">
+<picture>
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cr8-wide-dark.svg">
+  <source media="(min-width: 700px)" srcset="assets/cr8-wide-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cr8-phone-dark.svg">
+  <img src="assets/cr8-phone-light.svg" width="100%" alt="CR8: a desktop vinyl manager for DJs and collectors, built with Electron and Node. It searches Discogs, finds each track's BPM and key, and prints crate labels. When a track isn't listed on Beatport, it works out tempo and key from the audio itself.">
+</picture>
+</a>
 
-### [CR8](https://github.com/holaefrain/CR8)
+<a href="https://github.com/holaefrain/CLUBCUESSY-Website">
+<picture>
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/clubcuessy-wide-dark.svg">
+  <source media="(min-width: 700px)" srcset="assets/clubcuessy-wide-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/clubcuessy-phone-dark.svg">
+  <img src="assets/clubcuessy-phone-light.svg" width="100%" alt="CLUBCUESSY: the site for my dance music collective in Provo, Utah. Hand-written HTML, CSS and JavaScript on a Node and Express server, with event pages, a poster archive, articles, and ticket sales through Stripe.">
+</picture>
+</a>
 
-A desktop vinyl manager for DJs and collectors, built with Electron and Node. It searches Discogs, finds each track's BPM and key, and prints crate labels. When a track isn't listed on Beatport, it works out tempo and key from the audio itself.
-
-### [CLUBCUESSY](https://github.com/holaefrain/CLUBCUESSY-Website)
-
-<a href="https://www.clubcuessy.com"><img src="assets/clubcuessy.jpg" width="560" alt="CLUBCUESSY's upcoming events page, showing a collage poster for a lucha libre Halloween party"></a>
-
-The site for my dance music collective in Provo, Utah. Hand-written HTML, CSS and JavaScript on a Node and Express server, with event pages, a poster archive, articles, and ticket sales through Stripe. See it live at [clubcuessy.com](https://www.clubcuessy.com).
+**Code:** [DOOF](https://github.com/holaefrain/DOOF), [CR8](https://github.com/holaefrain/CR8) and [CLUBCUESSY](https://github.com/holaefrain/CLUBCUESSY-Website), which is live at [clubcuessy.com](https://www.clubcuessy.com).
 
 **Also:** [Debrief](https://github.com/holaefrain/CS-260---Debrief), a dating app in React, Node and MongoDB, and [Chess](https://github.com/holaefrain/chess), a multiplayer game in Java with WebSockets and MySQL.
 

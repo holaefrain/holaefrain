@@ -54,8 +54,8 @@ test('bending the pitch stretches the kick, so each cycle ends later', () => {
 });
 
 const themeColors = {
-  dark: ['#00ffff', '#ffa500', '#ffffff'],
-  light: ['#007a8a', '#b35c00', '#1f2328'],
+  dark: ['#ff3b3b', '#8c8c8c', '#ffffff'],
+  light: ['#c8102e', '#767676', '#0a0a0a'],
 };
 
 for (const [theme, colors] of Object.entries(themeColors)) {

@@ -3,8 +3,8 @@ import { fileURLToPath } from 'node:url';
 import { valueAt, pitchNodes, ampNodes, kickWave } from './envelope.mjs';
 
 const THEMES = {
-  dark: { pitch: '#00ffff', amp: '#ffa500', node: '#ffffff' },
-  light: { pitch: '#007a8a', amp: '#b35c00', node: '#1f2328' },
+  dark: { pitch: '#ff3b3b', amp: '#8c8c8c', node: '#ffffff' },
+  light: { pitch: '#c8102e', amp: '#767676', node: '#0a0a0a' },
 };
 
 const WIDTH = 1200;

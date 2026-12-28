@@ -14,7 +14,7 @@ const LAYOUTS = {
     width: 1200, height: 600, gridTop: 278, fade: 110,
     lines: [
       { y: 80, size: 24, color: 'muted', text: "Hi, I'm Efrain Cuessy" },
-      { y: 140, size: 46, color: 'ink', serif: true, text: 'Full-stack developer, C++ first' },
+      { y: 140, size: 46, color: 'ink', serif: true, text: 'Full-Stack Software Engineer, Music lover first' },
       { y: 194, size: 36, color: 'accent', serif: true, italic: true, text: 'I build software for music' },
       { y: 238, size: 24, color: 'muted', text: "A drum synth, a vinyl manager and a dance collective's site" },
     ],

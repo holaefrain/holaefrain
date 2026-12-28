@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<style>.ring{animation:ring 4s linear infinite}.cap{animation:cap 1s ease-out infinite}@keyframes ring{0%{transform:scale(0.280);opacity:1}100%{transform:scale(1);opacity:0}}@keyframes cap{0%{transform:scale(1.18)}60%,100%{transform:scale(1)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="card"><rect x="1" y="1" width="1198" height="338" rx="17"/></clipPath>
+<rect x=".5" y=".5" width="1199" height="339" rx="18" fill="#080808" stroke="#333333"/>
+<g clip-path="url(#card)"><g transform="translate(1000 130)">
+<circle class="ring" r="300" fill="none" stroke="#ff3b3b" stroke-width="2.5" vector-effect="non-scaling-stroke" opacity="0" style="animation-delay:0s"/>
+<circle class="ring" r="300" fill="none" stroke="#ff3b3b" stroke-width="2.5" vector-effect="non-scaling-stroke" opacity="0" style="animation-delay:-1s"/>
+<circle class="ring" r="300" fill="none" stroke="#ff3b3b" stroke-width="2.5" vector-effect="non-scaling-stroke" opacity="0" style="animation-delay:-2s"/>
+<circle class="ring" r="300" fill="none" stroke="#ff3b3b" stroke-width="2.5" vector-effect="non-scaling-stroke" opacity="0" style="animation-delay:-3s"/>
+<circle r="84" fill="#1c1c1c" stroke="#333333" stroke-width="3"/>
+<circle r="60.48" fill="none" stroke="#333333" stroke-width="2"/>
+<circle class="cap" r="28.560000000000002" fill="#ff3b3b"/>
+</g></g>
+<text class="copy" x="48" y="102" font-size="46" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">Get in touch</text>
+<text class="copy" x="48" y="160" font-size="34" font-style="italic" font-family="Georgia,'Times New Roman',serif" fill="#ff3b3b">Tell me what you're building.</text>
+<rect class="button" x="48" y="232" width="540" height="60" rx="10" fill="#080808" stroke="#ff3b3b" stroke-width="2"/><text x="318" y="271.1" font-size="26" text-anchor="middle" fill="#ffffff">efraincuessy@gmail.com</text>
+<rect class="button" x="612" y="232" width="540" height="60" rx="10" fill="#080808" stroke="#ff3b3b" stroke-width="2"/><text x="882" y="271.1" font-size="26" text-anchor="middle" fill="#ffffff">linkedin.com/in/holaefrain</text>
+</svg>

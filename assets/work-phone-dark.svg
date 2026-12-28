@@ -1,22 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1066" width="640" height="1066" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
-<style>.tile{animation:tile 6s linear infinite}.pad{animation:pad 6s linear infinite}@keyframes tile{0%,31%{stroke:#ff3b3b}35%,97%{stroke:#333333}100%{stroke:#ff3b3b}}@keyframes pad{0%,7%{fill:#ff3b3b}14%,100%{fill:#1c1c1c}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x=".5" y=".5" width="639" height="1065" rx="18" fill="#080808" stroke="#333333"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1110" width="640" height="1110" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<style>.tile{animation:tile 8s linear infinite}.pad{animation:pad 8s linear infinite}@keyframes tile{0%,23%{stroke:#ff3b3b}27%,97%{stroke:#333333}100%{stroke:#ff3b3b}}@keyframes pad{0%,5%{fill:#ff3b3b}11%,100%{fill:#1c1c1c}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="639" height="1109" rx="18" fill="#080808" stroke="#333333"/>
 <text x="48" y="86" font-size="46" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">How I work</text>
-<text class="quote" x="48" y="142" font-size="30" font-style="italic" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">I look for the part that can go wrong,</text>
-<text class="quote" x="48" y="179.5" font-size="30" font-style="italic" font-family="Georgia,'Times New Roman',serif" fill="#ff3b3b">and build around it.</text>
-<rect class="tile" x="48" y="212" width="544" height="236" rx="10" fill="none" stroke="#333333" stroke-width="2" style="animation-delay:0s"/><text x="70" y="258" font-size="32" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">Hit on time</text><text class="body" x="70" y="300" font-size="26" fill="#b0b0b0">Each MIDI note starts on its exact</text><text class="body" x="70" y="337" font-size="26" fill="#b0b0b0">audio sample, even in the middle of a</text><text class="body" x="70" y="374" font-size="26" fill="#b0b0b0">block.</text><text x="70" y="426" font-size="26" font-weight="600" fill="#ff3b3b">DOOF</text>
-<rect class="tile" x="48" y="472" width="544" height="236" rx="10" fill="none" stroke="#333333" stroke-width="2" style="animation-delay:2s"/><text x="70" y="518" font-size="32" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">Check first</text><text class="body" x="70" y="560" font-size="26" fill="#b0b0b0">A downloaded helper installs only if</text><text class="body" x="70" y="597" font-size="26" fill="#b0b0b0">its SHA-256 checksum matches the</text><text class="body" x="70" y="634" font-size="26" fill="#b0b0b0">release's.</text><text x="70" y="686" font-size="26" font-weight="600" fill="#ff3b3b">CR8</text>
-<rect class="tile" x="48" y="732" width="544" height="236" rx="10" fill="none" stroke="#333333" stroke-width="2" style="animation-delay:4s"/><text x="70" y="778" font-size="32" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">Break it on purpose</text><text class="body" x="70" y="820" font-size="26" fill="#b0b0b0">I broke working code to test the tests.</text><text class="body" x="70" y="857" font-size="26" fill="#b0b0b0">Four of them had been proving nothing.</text><text x="70" y="946" font-size="26" font-weight="600" fill="#ff3b3b">DOOF</text>
-<rect class="pad" x="48.0" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:0.00s"/>
-<rect class="pad" x="95.3" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:0.50s"/>
-<rect class="pad" x="142.7" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:1.00s"/>
-<rect class="pad" x="190.0" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:1.50s"/>
-<rect class="pad" x="237.3" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:2.00s"/>
-<rect class="pad" x="284.7" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:2.50s"/>
-<rect class="pad" x="332.0" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:3.00s"/>
-<rect class="pad" x="379.3" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:3.50s"/>
-<rect class="pad" x="426.7" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:4.00s"/>
-<rect class="pad" x="474.0" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:4.50s"/>
-<rect class="pad" x="521.3" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:5.00s"/>
-<rect class="pad" x="568.7" y="992" width="23.3" height="26" rx="5" fill="#1c1c1c" style="animation-delay:5.50s"/>
+<text class="quote" x="48" y="142" font-size="30" font-style="italic" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">Find the real problem first,</text>
+<text class="quote" x="48" y="179.5" font-size="30" font-style="italic" font-family="Georgia,'Times New Roman',serif" fill="#ff3b3b">then solve it in small steps.</text>
+<rect class="tile" x="48" y="212" width="544" height="182" rx="10" fill="none" stroke="#333333" stroke-width="2" style="animation-delay:0s"/><text x="70" y="258" font-size="32" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">Find the cause</text><text class="body" x="70" y="296" font-size="26" fill="#b0b0b0">Before I change anything, I reproduce</text><text class="body" x="70" y="332" font-size="26" fill="#b0b0b0">the problem and trace it to where it</text><text class="body" x="70" y="368" font-size="26" fill="#b0b0b0">starts.</text>
+<rect class="tile" x="48" y="418" width="544" height="182" rx="10" fill="none" stroke="#333333" stroke-width="2" style="animation-delay:2s"/><text x="70" y="464" font-size="32" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">Try the risky part</text><text class="body" x="70" y="502" font-size="26" fill="#b0b0b0">When I'm unsure of an idea, I build a</text><text class="body" x="70" y="538" font-size="26" fill="#b0b0b0">rough version, learn from it and throw</text><text class="body" x="70" y="574" font-size="26" fill="#b0b0b0">it away.</text>
+<rect class="tile" x="48" y="624" width="544" height="182" rx="10" fill="none" stroke="#333333" stroke-width="2" style="animation-delay:4s"/><text x="70" y="670" font-size="32" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">Take small steps</text><text class="body" x="70" y="708" font-size="26" fill="#b0b0b0">I split the work into pieces small</text><text class="body" x="70" y="744" font-size="26" fill="#b0b0b0">enough to test one at a time.</text>
+<rect class="tile" x="48" y="830" width="544" height="182" rx="10" fill="none" stroke="#333333" stroke-width="2" style="animation-delay:6s"/><text x="70" y="876" font-size="32" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">Prove it works</text><text class="body" x="70" y="914" font-size="26" fill="#b0b0b0">I break the code on purpose to make</text><text class="body" x="70" y="950" font-size="26" fill="#b0b0b0">sure the tests notice.</text>
+<rect class="pad" x="48.0" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:0.00s"/>
+<rect class="pad" x="83.5" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:0.50s"/>
+<rect class="pad" x="119.0" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:1.00s"/>
+<rect class="pad" x="154.5" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:1.50s"/>
+<rect class="pad" x="190.0" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:2.00s"/>
+<rect class="pad" x="225.5" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:2.50s"/>
+<rect class="pad" x="261.0" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:3.00s"/>
+<rect class="pad" x="296.5" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:3.50s"/>
+<rect class="pad" x="332.0" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:4.00s"/>
+<rect class="pad" x="367.5" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:4.50s"/>
+<rect class="pad" x="403.0" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:5.00s"/>
+<rect class="pad" x="438.5" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:5.50s"/>
+<rect class="pad" x="474.0" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:6.00s"/>
+<rect class="pad" x="509.5" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:6.50s"/>
+<rect class="pad" x="545.0" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:7.00s"/>
+<rect class="pad" x="580.5" y="1036" width="11.5" height="26" rx="5" fill="#1c1c1c" style="animation-delay:7.50s"/>
 </svg>

@@ -3,23 +3,24 @@ import { fileURLToPath } from 'node:url';
 import { THEMES, SANS, SERIF } from '../hero/generate.mjs';
 import { wrap } from '../cards/generate.mjs';
 
-export const QUOTE = ['I look for the part that can go wrong,', 'and build around it.'];
+export const QUOTE = ['Find the real problem first,', 'then solve it in small steps.'];
 
 export const STEPS = [
-  { title: 'Hit on time', body: 'Each MIDI note starts on its exact audio sample, even in the middle of a block.', project: 'DOOF' },
-  { title: 'Check first', body: "A downloaded helper installs only if its SHA-256 checksum matches the release's.", project: 'CR8' },
-  { title: 'Break it on purpose', body: 'I broke working code to test the tests. Four of them had been proving nothing.', project: 'DOOF' },
+  { title: 'Find the cause', body: 'Before I change anything, I reproduce the problem and trace it to where it starts.' },
+  { title: 'Try the risky part', body: "When I'm unsure of an idea, I build a rough version, learn from it and throw it away." },
+  { title: 'Take small steps', body: 'I split the work into pieces small enough to test one at a time.' },
+  { title: 'Prove it works', body: 'I break the code on purpose to make sure the tests notice.' },
 ];
 
 const MARGIN = 48;
 const GAP = 24;
 const PADS_PER_STEP = 4;
-const LOOP_SECONDS = 6;
+const LOOP_SECONDS = 8;
 const PAD_HEIGHT = 26;
 
 const LAYOUTS = {
-  wide: { width: 1200, columns: 3, title: 44, titleY: 92, quote: 32, quoteY: 148, tilesY: 220, tileHeight: 226, heading: 28, body: 21, leading: 31, chars: 32 },
-  phone: { width: 640, columns: 1, title: 46, titleY: 86, quote: 30, quoteY: 142, tilesY: 212, tileHeight: 236, heading: 32, body: 26, leading: 37, chars: 39 },
+  wide: { width: 1200, columns: 2, title: 44, titleY: 92, quote: 32, quoteY: 148, tilesY: 220, tileHeight: 142, heading: 30, body: 22, leading: 31, chars: 46 },
+  phone: { width: 640, columns: 1, title: 46, titleY: 86, quote: 30, quoteY: 142, tilesY: 212, tileHeight: 182, heading: 32, body: 26, leading: 36, chars: 38 },
 };
 
 export function renderWork(theme, layoutName) {
@@ -38,21 +39,20 @@ export function renderWork(theme, layoutName) {
   const css = [
     `.tile{animation:tile ${LOOP_SECONDS}s linear infinite}`,
     `.pad{animation:pad ${LOOP_SECONDS}s linear infinite}`,
-    `@keyframes tile{0%,31%{stroke:${colors.accent}}35%,97%{stroke:${colors.edge}}100%{stroke:${colors.accent}}}`,
-    `@keyframes pad{0%,7%{fill:${colors.accent}}14%,100%{fill:${colors.levels[0]}}}`,
+    `@keyframes tile{0%,23%{stroke:${colors.accent}}27%,97%{stroke:${colors.edge}}100%{stroke:${colors.accent}}}`,
+    `@keyframes pad{0%,5%{fill:${colors.accent}}11%,100%{fill:${colors.levels[0]}}}`,
     '@media (prefers-reduced-motion:reduce){*{animation:none!important}}',
   ].join('');
 
-  const tiles = STEPS.map(({ title, body, project }, i) => {
+  const tiles = STEPS.map(({ title, body }, i) => {
     const x = MARGIN + (i % columns) * (tileWidth + GAP);
     const y = tilesY + Math.floor(i / columns) * (tileHeight + GAP);
     const left = x + 22;
-    const bodyY = y + 88;
+    const bodyY = y + 84;
     return [
       `<rect class="tile" x="${x}" y="${y}" width="${tileWidth}" height="${tileHeight}" rx="10" fill="none" stroke="${colors.edge}" stroke-width="2" style="animation-delay:${i * stepSeconds}s"/>`,
       `<text x="${left}" y="${y + 46}" font-size="${layout.heading}" font-family="${SERIF}" fill="${colors.ink}">${title}</text>`,
       ...wrap(body, layout.chars).map((line, n) => `<text class="body" x="${left}" y="${bodyY + n * leading}" font-size="${layout.body}" fill="${colors.muted}">${line}</text>`),
-      `<text x="${left}" y="${y + tileHeight - 22}" font-size="${layout.body}" font-weight="600" fill="${colors.accent}">${project}</text>`,
     ].join('');
   });
 

@@ -23,8 +23,8 @@ const LAYOUTS = {
     width: 640, height: 640, gridTop: 318, fade: 60,
     lines: [
       { y: 70, size: 28, color: 'muted', text: "Hi, I'm Efrain Cuessy" },
-      { y: 128, size: 42, color: 'ink', serif: true, text: 'Full-stack developer,' },
-      { y: 178, size: 42, color: 'ink', serif: true, text: 'C++ first' },
+      { y: 128, size: 42, color: 'ink', serif: true, text: 'Full-Stack Software Engineer,' },
+      { y: 178, size: 42, color: 'ink', serif: true, text: 'Music lover first' },
       { y: 234, size: 36, color: 'accent', serif: true, italic: true, text: 'I build software for music' },
     ],
   },

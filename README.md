@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="A kick drum's pitch curve bending into shape above its waveform">
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/hero-wide-dark.svg">
+  <source media="(min-width: 700px)" srcset="assets/hero-wide-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
+  <img src="assets/hero-phone-light.svg" width="100%" alt="Efrain Cuessy, full-stack developer, C++ first. I build software for music. Below, squares from the contribution graph twinkle as they drift past.">
 </picture>
 
 I'm a full-stack developer who works in C++ first. Most of what I build is for music: making it, collecting it, and getting people in a room to dance to it.

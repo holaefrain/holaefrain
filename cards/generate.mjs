@@ -1,6 +1,7 @@
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { renderBanner } from '../banner/generate.mjs';
+import { renderDancers } from './dancers.mjs';
 import { THEMES, SANS, SERIF } from '../hero/generate.mjs';
 
 const MARGIN = 48;
@@ -30,7 +31,7 @@ export const PROJECTS = {
     title: 'CLUBCUESSY',
     copy: 'The site for my dance music collective in Provo, Utah. Hand-written HTML, CSS and JavaScript on a Node and Express server, with event pages, a poster archive, articles, and ticket sales through Stripe.',
     tech: 'JavaScript · Express · Stripe',
-    art: siteArt,
+    art: renderDancers,
   },
 };
 
@@ -79,18 +80,6 @@ function recordArt({ x, y, width, height }, colors) {
   ].join('');
 }
 
-function siteArt({ x, y, width, height }, colors) {
-  const photo = readFileSync(new URL('../assets/clubcuessy.jpg', import.meta.url)).toString('base64');
-  const imageWidth = width * 2.2;
-  const imageHeight = imageWidth * 720 / 1280;
-  return [
-    `<clipPath id="frame"><rect x="${x}" y="${y}" width="${width}" height="${height}" rx="10"/></clipPath>`,
-    `<style>@keyframes scroll{0%,12%{transform:none}48%,62%{transform:translateY(${(height - imageHeight).toFixed(1)}px)}98%,100%{transform:none}}</style>`,
-    `<g clip-path="url(#frame)"><image class="scroll" x="${(x + (width - imageWidth) / 2).toFixed(1)}" y="${y}" width="${imageWidth.toFixed(1)}" height="${imageHeight.toFixed(1)}" href="data:image/jpeg;base64,${photo}"/></g>`,
-    `<rect x="${x}" y="${y}" width="${width}" height="${height}" rx="10" fill="none" stroke="${colors.edge}"/>`,
-  ].join('');
-}
-
 export function renderCard(name, theme, layoutName) {
   const { title, copy, tech, art } = PROJECTS[name];
   const colors = THEMES[theme];
@@ -104,7 +93,6 @@ export function renderCard(name, theme, layoutName) {
   const css = [
     '.spin{animation:spin 8s linear infinite}',
     '@keyframes spin{to{transform:rotate(360deg)}}',
-    '.scroll{animation:scroll 18s ease-in-out infinite}',
     '@media (prefers-reduced-motion:reduce){*{animation:none!important}}',
   ].join('');
 

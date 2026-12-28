@@ -30,7 +30,7 @@ I'm a full-stack developer who works in C++ first. Most of what I build is for m
   <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/clubcuessy-wide-dark.svg">
   <source media="(min-width: 700px)" srcset="assets/clubcuessy-wide-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/clubcuessy-phone-dark.svg">
-  <img src="assets/clubcuessy-phone-light.svg" width="100%" alt="CLUBCUESSY: the site for my dance music collective in Provo, Utah. Hand-written HTML, CSS and JavaScript on a Node and Express server, with event pages, a poster archive, articles, and ticket sales through Stripe.">
+  <img src="assets/clubcuessy-phone-light.svg" width="100%" alt="CLUBCUESSY: the site for my dance music collective in Provo, Utah. Hand-written HTML, CSS and JavaScript on a Node and Express server, with event pages, a poster archive, articles, and ticket sales through Stripe. Beside it, four hand-drawn people dance in a loop.">
 </picture>
 </a>
 

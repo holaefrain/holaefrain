@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
-<style>.spin{animation:spin 8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.scroll{animation:scroll 18s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<style>.spin{animation:spin 8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x=".5" y=".5" width="1199" height="399" rx="18" fill="#ffffff" stroke="#d4d4d4"/>
 <text x="48" y="92" font-size="44" font-family="Georgia,'Times New Roman',serif" fill="#0a0a0a">DOOF</text>
 <text class="copy" x="48" y="146" font-size="22" fill="#555555">A kick drum synth plugin (VST3 and standalone) built</text>

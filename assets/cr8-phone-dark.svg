@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 833" width="640" height="833" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
-<style>.spin{animation:spin 8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.scroll{animation:scroll 18s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<style>.spin{animation:spin 8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x=".5" y=".5" width="639" height="832" rx="18" fill="#080808" stroke="#333333"/>
 <text x="48" y="86" font-size="46" font-family="Georgia,'Times New Roman',serif" fill="#ffffff">CR8</text>
 <text class="copy" x="48" y="142" font-size="27" fill="#b0b0b0">A desktop vinyl manager for DJs and</text>

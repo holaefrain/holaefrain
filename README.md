@@ -38,4 +38,11 @@ I'm a full-stack developer who works in C++ first. Most of what I build is for m
 
 **Also:** [Debrief](https://github.com/holaefrain/CS-260---Debrief), a dating app in React, Node and MongoDB, and [Chess](https://github.com/holaefrain/chess), a multiplayer game in Java with WebSockets and MySQL.
 
+<picture>
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/work-wide-dark.svg">
+  <source media="(min-width: 700px)" srcset="assets/work-wide-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-phone-dark.svg">
+  <img src="assets/work-phone-light.svg" width="100%" alt="How I work: I look for the part that can go wrong, and build around it. Hit on time: each MIDI note starts on its exact audio sample, even in the middle of a block (DOOF). Check first: a downloaded helper installs only if its SHA-256 checksum matches the release's (CR8). Break it on purpose: I broke working code to test the tests, and four of them had been proving nothing (DOOF).">
+</picture>
+
 **Get in touch:** [efraincuessy@gmail.com](mailto:efraincuessy@gmail.com) or [LinkedIn](https://www.linkedin.com/in/holaefrain/)

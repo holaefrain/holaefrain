@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1066" width="640" height="1066" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<style>.tile{animation:tile 6s linear infinite}.pad{animation:pad 6s linear infinite}@keyframes tile{0%,31%{stroke:#c8102e}35%,97%{stroke:#d4d4d4}100%{stroke:#c8102e}}@keyframes pad{0%,7%{fill:#c8102e}14%,100%{fill:#ececec}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="639" height="1065" rx="18" fill="#ffffff" stroke="#d4d4d4"/>
+<text x="48" y="86" font-size="46" font-family="Georgia,'Times New Roman',serif" fill="#0a0a0a">How I work</text>
+<text class="quote" x="48" y="142" font-size="30" font-style="italic" font-family="Georgia,'Times New Roman',serif" fill="#0a0a0a">I look for the part that can go wrong,</text>
+<text class="quote" x="48" y="179.5" font-size="30" font-style="italic" font-family="Georgia,'Times New Roman',serif" fill="#c8102e">and build around it.</text>
+<rect class="tile" x="48" y="212" width="544" height="236" rx="10" fill="none" stroke="#d4d4d4" stroke-width="2" style="animation-delay:0s"/><text x="70" y="258" font-size="32" font-family="Georgia,'Times New Roman',serif" fill="#0a0a0a">Hit on time</text><text class="body" x="70" y="300" font-size="26" fill="#555555">Each MIDI note starts on its exact</text><text class="body" x="70" y="337" font-size="26" fill="#555555">audio sample, even in the middle of a</text><text class="body" x="70" y="374" font-size="26" fill="#555555">block.</text><text x="70" y="426" font-size="26" font-weight="600" fill="#c8102e">DOOF</text>
+<rect class="tile" x="48" y="472" width="544" height="236" rx="10" fill="none" stroke="#d4d4d4" stroke-width="2" style="animation-delay:2s"/><text x="70" y="518" font-size="32" font-family="Georgia,'Times New Roman',serif" fill="#0a0a0a">Check first</text><text class="body" x="70" y="560" font-size="26" fill="#555555">A downloaded helper installs only if</text><text class="body" x="70" y="597" font-size="26" fill="#555555">its SHA-256 checksum matches the</text><text class="body" x="70" y="634" font-size="26" fill="#555555">release's.</text><text x="70" y="686" font-size="26" font-weight="600" fill="#c8102e">CR8</text>
+<rect class="tile" x="48" y="732" width="544" height="236" rx="10" fill="none" stroke="#d4d4d4" stroke-width="2" style="animation-delay:4s"/><text x="70" y="778" font-size="32" font-family="Georgia,'Times New Roman',serif" fill="#0a0a0a">Break it on purpose</text><text class="body" x="70" y="820" font-size="26" fill="#555555">I broke working code to test the tests.</text><text class="body" x="70" y="857" font-size="26" fill="#555555">Four of them had been proving nothing.</text><text x="70" y="946" font-size="26" font-weight="600" fill="#c8102e">DOOF</text>
+<rect class="pad" x="48.0" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:0.00s"/>
+<rect class="pad" x="95.3" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:0.50s"/>
+<rect class="pad" x="142.7" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:1.00s"/>
+<rect class="pad" x="190.0" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:1.50s"/>
+<rect class="pad" x="237.3" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:2.00s"/>
+<rect class="pad" x="284.7" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:2.50s"/>
+<rect class="pad" x="332.0" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:3.00s"/>
+<rect class="pad" x="379.3" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:3.50s"/>
+<rect class="pad" x="426.7" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:4.00s"/>
+<rect class="pad" x="474.0" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:4.50s"/>
+<rect class="pad" x="521.3" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:5.00s"/>
+<rect class="pad" x="568.7" y="992" width="23.3" height="26" rx="5" fill="#ececec" style="animation-delay:5.50s"/>
+</svg>
